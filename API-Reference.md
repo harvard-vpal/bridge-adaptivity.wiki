@@ -12,7 +12,7 @@ Submit a problem attempt result for a student
 
 Example:
 ```
-POST http://www.bridgeexample.com/api/problem_attempt
+POST http://www.bridge-example.com/api/problem_attempt
 {
     "activity": "428a625n"
     "user": "myusername"
@@ -35,7 +35,7 @@ Submit a problem result attempt for a student
 
 Example:
 ```
-POST http://www.engineexample.com/api/problem_attempt
+POST http://www.engine-example.com/api/transaction
 {
     "course_id":"5",
     "activity_id":"2",
@@ -56,7 +56,7 @@ Get an activity recommendation for a student
 
 Example request:
 ```
-GET http://www.exampleengine.com/api/activity
+GET http://www.example-engine.com/api/activity
 {
   "course_id":"5",
   "activity_id":"2",
