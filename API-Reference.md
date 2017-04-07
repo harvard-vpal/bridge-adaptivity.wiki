@@ -1,8 +1,7 @@
-# API References
+# LMS to Bridge
+## Problem Attempt 
+**Submit a problem attempt result for a student**
 
-## LMS to Bridge
-
-**Problem Attempt**: Submit a problem attempt result for a student
 * URL: /api/problem_attempt
 * Method: POST
 * URL Params:
@@ -22,8 +21,10 @@ POST http://www.bridgeexample.com/api/problem_attempt
 }
 ```
 
-## Bridge to Engine
-**Transaction**: Submit a problem result attempt for a student
+# Bridge to Engine
+## Transaction
+**Submit a problem result attempt for a student**
+
 * URL: /api/transaction
 * Method: POST
 * URL Params:
@@ -39,7 +40,8 @@ POST http://www.engineexample.com/api/problem_attempt
 }
 ```
 
-**Activity**: Get an activity recommendation for a student
+## Activity
+Get an activity recommendation for a student
 * URL: /api/activity
 * Method: GET
 * URL Params:
