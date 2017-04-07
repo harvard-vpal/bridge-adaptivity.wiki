@@ -1,6 +1,6 @@
 # LMS to Bridge
 ## Problem Attempt 
-**Submit a problem attempt result for a student**
+Description: Submit a problem attempt result for a student**
 
 * URL: /api/problem_attempt
 * Method: POST
