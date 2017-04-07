@@ -10,7 +10,7 @@ Submit a problem attempt result for a student
     - points
     - max_points
 
-Example:
+Example request:
 ```
 POST http://www.bridge-example.com/api/problem_attempt
 {
@@ -33,7 +33,7 @@ Submit a problem result attempt for a student.
     - user_id
     - result
 
-Example:
+Example request:
 ```
 POST http://www.engine-example.com/api/transaction
 {
