@@ -4,7 +4,7 @@ Submit a problem attempt result for a student
 
 * URL: /api/problem_attempt
 * Method: POST
-* URL Params:
+* Request parameters:
     - activity
     - user
     - points
@@ -23,14 +23,14 @@ POST http://www.bridge-example.com/api/problem_attempt
 
 # Bridge to Engine
 ## Transaction
-Submit a problem result attempt for a student
+Submit a problem result attempt for a student.
 
 * URL: /api/transaction
 * Method: POST
-* URL Params:
+* Request parameters:
     - course_id
     - activity_id
-    - student_id
+    - user_id
     - result
 
 Example:
@@ -39,8 +39,8 @@ POST http://www.engine-example.com/api/transaction
 {
     "course_id":"5",
     "activity_id":"2",
-    "student_id":"120",
-    "result":"incorrect"
+    "user_id":"120",
+    "result":"0.5"
 }
 ```
 
@@ -51,8 +51,8 @@ Get an activity recommendation for a student
 * Method: GET
 * URL Params:
     - course_id
-    - problem_id
-    - student_id
+    - activity_id
+    - user_id
 
 Example request:
 ```
@@ -60,7 +60,7 @@ GET http://www.example-engine.com/api/activity
 {
   "course_id":"5",
   "activity_id":"2",
-  "student_id":"1701"
+  "user_id":"1701"
 }
 ```
 Example Response:
