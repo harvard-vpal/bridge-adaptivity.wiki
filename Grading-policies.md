@@ -8,6 +8,9 @@ Detail: Let a_i denote the points available for the i'th activity in the sequenc
 ## 2. Trials Count
 Summary: **Overall score is the number of attempts made divided by the threshold Q, or 1 if the number of attempts made is greater than Q.**
 
+Detail: Let t_i denote the student's count of trials for the i'th activity in the sequence. Let Q, the threshold (a configurable parameter) be a positive integer. Then the sequence score is sum(t_i)/(max(Q, sum_i(t_i)). The effect of Q, a "minimum attempts threshold" is to encourage students to keep doing problems in the sequence until the sum of the attempts made in the sequence is greater than Q, otherwise they will not be able to attain full credit.
+
+
 ## 3. Grade on Sequence Completion
 Summary: **Overall score is 0 if sequence is incomplete, and 1 once sequence is complete.**
 
