@@ -5,7 +5,7 @@
     * Create new bridge_user model (set username and password
 
 ### 2. Log in as bridge user to authoring interface
-(e.g. https://<host>/)
+(e.g. https://{host}/)
 
 ### 3. Create a collection
 A "collection" is defined as an unordered set of activities
