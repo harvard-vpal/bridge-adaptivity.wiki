@@ -1,6 +1,5 @@
 ### [Home](https://github.com/harvard-vpal/dart-app/wiki)
 ### About
-* [**Setup**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setup)
 * [**Related repositories**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Related-repositories)
 
 ### Usage
@@ -8,4 +7,5 @@
 * [**Setting up collections**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setting-up-a-collection-for-use-in-a-course)
 
 ### Development
+* [**Setup**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setup)
 * [**API documentation**](https://github.com/harvard-vpal/dart-app/wiki/Contributor-guidelines)
