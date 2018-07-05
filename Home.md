@@ -5,6 +5,7 @@ Welcome to the ALOSI wiki!
 Adaptive learning aims to provide more personalized experiences that lead to higher levels of engagement and learning gains. We see a need for more evidence and transparency on the factors that make adaptive learning effective, and systems to facilitate adaptive  learning implementation and research.
 
 The ALOSI framework facilitates adaptive learning  implementation and research, and is composed of four types of components:
+
 | Component      | Role                                                          | Example platform                 |
 |----------------|---------------------------------------------------------------|----------------------------------|
 | LMS            | Learning Management System                                    | edX, Canvas, or any LTI consumer |
