@@ -22,7 +22,7 @@ The Bridge for Adaptivity facilitates interfacing with multiple types of externa
 
 ## Resources:
 ### Documentation:
-See the navigation sidebar on the right-hand side of this page ->
+See the navigation sidebar on the top right-hand side of this page for documentation pages, including setup steps for developers and user guides for instructors/researchers.
 ### Related github repositories:
 * ALOSI Adaptive Engine - https://github.com/harvard-vpal/adaptive-engine
 * ALOSI library - https://github.com/harvard-vpal/alosi
