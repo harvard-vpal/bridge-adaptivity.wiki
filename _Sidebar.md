@@ -8,4 +8,4 @@
 
 ### Development
 * [**Setup**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setup)
-* [**API documentation**](https://github.com/harvard-vpal/dart-app/wiki/Contributor-guidelines)
+* [**API documentation**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/API-documentation)
