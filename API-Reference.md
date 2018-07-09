@@ -1,3 +1,6 @@
+See our API documentation on SwaggerHub:
+https://app.swaggerhub.com/apis/alosi/engine/2.0.0
+
 # LMS to Bridge
 ## Problem Attempt 
 Submit a problem attempt result for a student
