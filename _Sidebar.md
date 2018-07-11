@@ -2,10 +2,13 @@
 ### About
 * [**Related repositories**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Related-repositories)
 
-### Usage
-* [**Outline**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Workflow-for-using-ALOSI-system-in-a-course,-for-instructors-and-course-developers)
-* [**Setting up collections**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setting-up-a-collection-for-use-in-a-course)
-
 ### Development
 * [**Setup**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setup)
 * [**API documentation**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/API-documentation)
+
+### Admin
+* [**System configuration**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/System-configuration)
+
+### Usage
+* [**Outline**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Workflow-for-using-ALOSI-system-in-a-course,-for-instructors-and-course-developers)
+* [**Setting up collections**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setting-up-a-collection-for-use-in-a-course)
