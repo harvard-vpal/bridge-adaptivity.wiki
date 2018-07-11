@@ -3,7 +3,8 @@
 * Go to LMS admin ({host}/admin).
 
 ### Set up api access
-* In LMS admin panel, go to Django OAuth Toolkit > Applications > Add application (/admin/oauth2_provider/application/add)
+#### In the LMS admin panel
+* Go to Django OAuth Toolkit > Applications > Add application (/admin/oauth2_provider/application/add)
 * Copy the client id / client secret that is generated. Fill in other fields:
     * User = choose an existing admin user (API is able to list all courses the user has access to)
     * Redirect uris: leave blank
