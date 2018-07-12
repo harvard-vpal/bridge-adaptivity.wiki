@@ -6,8 +6,9 @@
 * [**Setup**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Setup)
 * [**API documentation**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/API-documentation)
 
-### Admin
-* [**System configuration**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/System-configuration)
+### System Configuration
+* [**Configuring a new Open edX content source**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Configuring-a-new-Open-edX-content-source)
+* [**Configuring a new external adaptive engine**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Configuring-a-new-external-adaptive-engine)
 
 ### Usage
 * [**Outline**](https://github.com/harvard-vpal/bridge-adaptivity/wiki/Workflow-for-using-ALOSI-system-in-a-course,-for-instructors-and-course-developers)
