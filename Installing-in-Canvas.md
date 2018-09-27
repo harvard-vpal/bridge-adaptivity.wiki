@@ -6,11 +6,11 @@ Inside a Canvas course, go to course settings ("Settings" in the left navigation
 
 Create a new app configuration ("+ App" button), and populate the settings:
 * Configuration Type = Manual Entry
-* Name = {name you wish to use}
+* Name = {name you wish to use}, e.g. "Bridge for Adaptivity (dev.example.com)"
 * Consumer Key = {your key generated from bridge admin}
 * Shared Secret = {your secret generated from bridge admin}
 * Launch URL = {leave this blank}
-* Domain = {example.com} note there is no "https://" here
+* Domain = {dev.example.com} note there is no "https://" here
 * Privacy = Anonymous
 * Custom Fields = {leave this blank}
 * Description = {description you wish to use}
